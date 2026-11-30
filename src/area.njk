@@ -75,10 +75,10 @@ permalink: "{{ area.url }}"
     <div class="osi-people">
 {%- for member in area.heads %}
       <div class="osi-person">
-        {{ parts.avatar(member, true) }}
+        <a class="osi-person__photo" href="{{ member.url }}" tabindex="-1" aria-hidden="true">{{ parts.avatar(member, true) }}</a>
         <div>
           <div class="osi-person__role">Head of this area</div>
-          <div class="osi-person__name">{{ member.name }}</div>
+          <div class="osi-person__name"><a href="{{ member.url }}">{{ member.name }}</a></div>
           <div class="osi-member__field">{{ member.expertise }}</div>
         </div>
       </div>
@@ -88,7 +88,7 @@ permalink: "{{ area.url }}"
 {%- if area.others.length %}
     <ul class="osi-people osi-people--small">
 {%- for member in area.others %}
-      <li class="osi-person">{{ parts.avatar(member) }}<div><div class="osi-person__name">{{ member.name }}</div><div class="osi-member__field">{{ member.expertise }}</div></div></li>
+      <li class="osi-person"><a class="osi-person__photo" href="{{ member.url }}" tabindex="-1" aria-hidden="true">{{ parts.avatar(member) }}</a><div><div class="osi-person__name"><a href="{{ member.url }}">{{ member.name }}</a></div><div class="osi-member__field">{{ member.expertise }}</div></div></li>
 {%- endfor %}
     </ul>
 {%- endif %}

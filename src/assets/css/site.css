@@ -205,7 +205,7 @@ html { scroll-padding-top: calc(var(--osi-header) + 12px); scroll-behavior: smoo
 .site .osi-member__photo-link { display: block; align-self: flex-start; width: min(100%, 176px); margin-bottom: 10px; border-radius: 50%; }
 .site .osi-member__photo { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; background-color: #DCE5E7; }
 .site .osi-member__photo { transition: box-shadow 0.2s ease; }
-.site .osi-member__photo-link:hover .osi-member__photo { box-shadow: 0 6px 18px rgba(14, 42, 48, 0.22); }
+.site .osi-member__photo-link:hover .osi-member__photo { box-shadow: 0 1px 4px rgba(14, 42, 48, 0.2); }
 .site .osi-member h2 a { color: var(--osi-ink); text-decoration: none; }
 .site .osi-member h2 a:hover, .site .osi-member h2 a:focus { color: var(--osi-petrol); text-decoration: underline; }
 .site .osi-member h2 { font-size: 20px; line-height: 1.3; }
@@ -382,3 +382,15 @@ html { scroll-padding-top: calc(var(--osi-header) + 12px); scroll-behavior: smoo
 }
 /* the sections already close with a line; no second line right below */
 .site .osi-folds ~ .osi-more { border-top: 0; padding-top: 0; }
+
+/* ---- People on the area pages lead to the members' pages ---- */
+.site .osi-person__photo { flex: none; display: block; border-radius: 50%; }
+.site .osi-person__photo .osi-avatar { transition: box-shadow 0.2s ease; }
+.site .osi-person__photo:hover .osi-avatar { box-shadow: 0 1px 3px rgba(14, 42, 48, 0.2); }
+.site .osi-heads__name { color: var(--osi-ink); text-decoration: none; }
+.site .osi-heads__name:hover, .site .osi-heads__name:focus { color: var(--osi-petrol); text-decoration: underline; }
+.site .osi-person__name a { color: var(--osi-ink); text-decoration: none; }
+.site .osi-person__name a:hover, .site .osi-person__name a:focus { color: var(--osi-petrol); text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+  .site .osi-person__photo .osi-avatar { transition: none; }
+}

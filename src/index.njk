@@ -39,7 +39,7 @@ permalink: /
           <div class="osi-label">Heads of this area</div>
           <ul>
 {%- for member in pillar.heads %}
-            <li>{{ parts.avatar(member) }}<span>{{ member.name }}</span></li>
+            <li><a class="osi-person__photo" href="{{ member.url }}" tabindex="-1" aria-hidden="true">{{ parts.avatar(member) }}</a><a class="osi-heads__name" href="{{ member.url }}">{{ member.name }}</a></li>
 {%- endfor %}
           </ul>
         </div>

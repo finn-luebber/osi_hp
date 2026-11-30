@@ -1,6 +1,6 @@
 # OSI Lübeck website (static version)
 
-**Version 1.8.0.** Contains five example news (titles start with “Example:”) and example About texts for the first three team members; replace or delete them in the editor. The news of the old website are brought in once with the import described in docs/HOSTING.md.
+**Version 1.8.2.** Contains five example news (titles start with “Example:”) and example About texts for the first three team members; replace or delete them in the editor. The news of the old website are brought in once with the import described in docs/HOSTING.md.
 
 The public website of the Open Science Initiative Lübeck, built as plain files from the content in this Git repository. It looks and reads exactly like the earlier PHP version; only the way content is stored and published changed.
 
