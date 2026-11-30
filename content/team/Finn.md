@@ -2,7 +2,7 @@
 name: "Finn Lübber"
 expertise: "Research funding, causal inference"
 institute: "Department of Psychiatry and Psychotherapy"
-photo: "/uploads/snl-people-0V5A4213-1024x683-1.jpg"
+photo: "/uploads/snl-people-0V5A4213-1024x683-1.jpeg"
 order: 20
 area_open_science: "member"
 area_citizen_science: "member"
