@@ -242,7 +242,9 @@ export default async function () {
     }
     return { name: str(meta.name), expertise: str(meta.expertise), institute: str(meta.institute), order: Number(meta.order) || 0,
       photo: picture(meta.photo, file, `Portrait of ${str(meta.name)}`), sections, hidden: meta.hidden === true,
-      slug: slugify(f.replace(/\.md$/, '')), about: block(body) };
+      slug: slugify(f.replace(/\.md$/, '')), about: block(body),
+      // the area pages show at most two fields of expertise (entries separated by commas or semicolons)
+      expertiseShort: str(meta.expertise).split(/\s*[,;\n]\s*/).filter(Boolean).slice(0, 2).join(', ') };
   }).filter((m) => m.name && !m.hidden).sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
   for (const m of members) m.url = `/team/${m.slug}/`;
   const membersFor = (area, headsOnly = false) => members.filter((m) => area in m.sections && (!headsOnly || m.sections[area]))
