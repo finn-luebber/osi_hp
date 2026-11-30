@@ -19,7 +19,7 @@ Both versions set the editor up by themselves from where the build runs: reposit
 ## Before you start
 
 - A Git account for every editor (GitHub or GitLab).
-- For trying things on your own computer: [Node.js](https://nodejs.org) 20 or newer and Git.
+- For trying things on your own computer: [Node.js](https://nodejs.org) 20 or newer, Git, and the package manager [pnpm](https://pnpm.io) (after installing Node.js, run `corepack enable` once, or `npm install -g pnpm`).
 - The folder from the ZIP file, uploaded as a new repository with the branch `main`.
 
 ```
@@ -117,7 +117,7 @@ Editors then open `/admin/` (there is no link to it on the site; bookmark it) an
 The repository starts without news. All posts of the old WordPress site at osi-luebeck.de, with their featured pictures and the pictures inside their texts, are copied over by an import that has to run where the old site can be reached:
 
 - **On GitHub:** Actions › **Import news from the old website** › **Run workflow** (the address of the old site is filled in). It saves the news to `content/news/`, the pictures to `content/uploads/`, and starts the build. Takes a few minutes.
-- **On your own computer:** `npm ci`, then `npm run import-old-site`, then commit and push.
+- **On your own computer:** `pnpm install`, then `pnpm run import-old-site`, then commit and push.
 
 What the import does:
 - one news item per post, with the original date, title, text (links, bold, lists, headings), short summary, categories as labels, and the featured picture with its description;
@@ -140,12 +140,12 @@ Run the import **before** the old site is switched off or osi-luebeck.de is poin
 ## On your own computer
 
 ```
-npm ci
-npm start            # website at http://localhost:8080, rebuilt on every change
-npm run cms          # second window: editor at http://localhost:8080/admin/, works on the files here
+pnpm install
+pnpm start           # website at http://localhost:8080, rebuilt on every change
+pnpm run cms         # second window: editor at http://localhost:8080/admin/, works on the files here
 ```
 
-`npm run cms` needs no login. Save in the editor, check the result at http://localhost:8080, then commit and push with Git.
+`pnpm run cms` needs no login. Save in the editor, check the result at http://localhost:8080, then commit and push with Git.
 
 ---
 
@@ -176,7 +176,7 @@ Normally not needed; for special cases (another branch, a mirror, testing):
 
 ## Updating the tools
 
-Versions are fixed in `package.json` and `package-lock.json`, so builds stay identical. To update, change the version, run `npm install`, check locally, commit. The editor is the folder `admin/decap/`; replace it with the `dist` files of a newer `decap-cms` package.
+Versions are fixed in `package.json` and `pnpm-lock.yaml`, so builds stay identical. To update, change the version, run `pnpm install`, check locally, commit. The editor is the folder `admin/decap/`; replace it with the `dist` files of a newer `decap-cms` package.
 
 ## When something goes wrong
 
