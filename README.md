@@ -8,7 +8,7 @@ The public website of the Open Science Initiative Lübeck, built as plain files 
 
 1. **Content** lives in `content/` as text files: one file per news item, team member and box, one file per page with its texts, and the pictures in `content/uploads/`.
 2. **Editing** happens either in the editing interface at `/admin/` (Decap CMS; not linked from the site) or directly in the files. Every save is a commit in Git, with author and date.
-3. **Building:** after each commit, GitHub or GitLab runs `npx @11ty/eleventy`, which turns `content/` into finished pages in `_site/` (Eleventy 3.1.7). Pictures are re-encoded on the way, which removes camera and location data, and get small copies for thumbnails.
+3. **Building:** after each commit, GitHub or GitLab runs `pnpm exec eleventy`, which turns `content/` into finished pages in `_site/` (Eleventy 3.1.7). Pictures are re-encoded on the way, which removes camera and location data, and get small copies for thumbnails.
 4. **Publishing:** the finished pages are served by GitHub Pages or GitLab Pages, or copied to your own web server. No program and no database run on the web server.
 
 ## Folders

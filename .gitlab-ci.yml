@@ -13,13 +13,16 @@ variables:
 
 build:
   stage: build
-  cache: { key: npm, paths: [.npm/] }
+  cache: { key: pnpm, paths: [.pnpm-store/] }
   script:
-    - npm ci --cache .npm --prefer-offline
+    # pnpm in the version named under "packageManager" in package.json
+    - corepack enable
+    - pnpm config set store-dir .pnpm-store
+    - pnpm install --frozen-lockfile
     # GitLab Pages may serve the site from a sub-folder such as /website/; links follow it.
     - if [ "$DEPLOY_TARGET" = "pages" ] && [ -n "$CI_PAGES_URL" ]; then export PATH_PREFIX="$(node -e 'const p=new URL(process.env.CI_PAGES_URL).pathname; console.log(p.endsWith("/")?p:p+"/")')"; fi
     - export SITE_URL="${SITE_URL:-$CI_PAGES_URL}"
-    - npx @11ty/eleventy
+    - pnpm exec eleventy
   artifacts:
     paths: [_site]
     expire_in: 1 week
