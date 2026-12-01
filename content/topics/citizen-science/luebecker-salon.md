@@ -1,5 +1,5 @@
 ---
 title: "Lübecker Salon"
-summary: "[SHORT DESCRIPTION]"
+summary: "Enterpreneurs and Scientists are brought together by the Chamber of Industry and Commerce (IHK), Technische Hochschule and University to foster exchange and cooperation. The Lübecker Salon takes place twice a year."
 order: 20
 ---
