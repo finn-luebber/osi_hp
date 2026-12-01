@@ -6,9 +6,9 @@ image_alt: "Abstract pattern (demo picture)"
 labels: "News"
 show_on:
   - home
-  - open-science
+  - metascience
 featured: false
 draft: false
 ---
 
-[Copy the text of the original post here.]
+Finn Lübber and Sören Krach from the Open Science Initiative (OSI) Lübeck discussed recent evaluations of the funding program at the StIL with members of the foundation.  
