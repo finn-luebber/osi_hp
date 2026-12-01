@@ -95,7 +95,7 @@ async function preparePictures() {
       if ((meta.orientation || 1) >= 5) [w, h] = [h, w];            // turned photos
       const scale = Math.min(1, 1600 / Math.max(w, h));
       const name = `${base}.${isJpeg ? 'jpg' : 'png'}`;
-      pictures.set(`/uploads/${file}`, { url: `/uploads/${name}`, thumb: `/uploads/${base}-thumb.jpg`, width: Math.round(w * scale), height: Math.round(h * scale) });
+      pictures.set(`/uploads/${file}`, { url: `/uploads/${name}`, thumb: `/uploads/${base}-thumb.jpg`, width: Math.round(w * scale), height: Math.round(h * scale), base, src: path.join(dir, file) });
       jobs.push({ src: path.join(dir, file), name, thumb: `${base}-thumb.jpg`, isJpeg });
     } catch (err) {
       warn(`content/uploads/${file}`, `cannot be read as a picture (${err.message})`);
@@ -103,6 +103,33 @@ async function preparePictures() {
   }
   globalThis.osiPictureJobs = jobs;
 }
+/* ---------- cut-outs: ready-cropped copies for news cards, the News list and portraits ---------- */
+/* "auto" lets the picture tool find the most striking part (usually people and faces);
+   the other choices keep that part of the picture in view. */
+
+const CUTS = { wide: [800, 450], photo: [480, 320], square: [400, 400] };   // 16:9, 3:2, 1:1
+const FOCUS = { auto: 'attention', 'top-left': 'northwest', top: 'north', 'top-right': 'northeast', left: 'west', center: 'centre',
+  right: 'east', 'bottom-left': 'southwest', bottom: 'south', 'bottom-right': 'southeast' };
+const cutJobs = new Map();
+function focusOf(value, where) {
+  const f = str(value) || 'auto';
+  if (FOCUS[f]) return f;
+  warn(where, `unknown cut-out "${f}"; using automatic`);
+  return 'auto';
+}
+/** Adds the cut-outs (wide, photo, square) to a picture, for the chosen focus. */
+function withCuts(p, focus, kinds) {
+  if (!p) return p;
+  const cuts = {};
+  for (const kind of kinds) {
+    const [width, height] = CUTS[kind];
+    const name = `${p.base}-${kind}-${focus}.jpg`;
+    if (!cutJobs.has(name)) cutJobs.set(name, { src: p.src, name, width, height, position: FOCUS[focus] });
+    cuts[kind] = `/uploads/${name}`;
+  }
+  return { ...p, ...cuts, focus };
+}
+
 function picture(ref, where, alt = '') {
   const key = str(ref);
   if (!key) return null;
@@ -241,7 +268,7 @@ export default async function () {
       if (SECTIONS[a?.area]) sections[a.area] = a.role === 'head';
     }
     return { name: str(meta.name), expertise: str(meta.expertise), institute: str(meta.institute), order: Number(meta.order) || 0,
-      photo: picture(meta.photo, file, `Portrait of ${str(meta.name)}`), sections, hidden: meta.hidden === true,
+      photo: withCuts(picture(meta.photo, file, `Portrait of ${str(meta.name)}`), focusOf(meta.photo_focus, file), ['square']), sections, hidden: meta.hidden === true,
       slug: slugify(f.replace(/\.md$/, '')), about: block(body),
       // the area pages show at most two fields of expertise (entries separated by commas or semicolons)
       expertiseShort: str(meta.expertise).split(/\s*[,;\n]\s*/).filter(Boolean).slice(0, 2).join(', ') };
@@ -264,7 +291,7 @@ export default async function () {
     const item = {
       slug: f.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, ''),
       title: str(meta.title), date, dateText: fmtDate(date), summary: str(meta.summary), body: block(body),
-      image: picture(meta.image, file, meta.image_alt),
+      image: withCuts(picture(meta.image, file, meta.image_alt), focusOf(meta.image_focus, file), ['wide', 'photo', 'square']),
       labels: [...new Map((typeof meta.labels === 'string' ? meta.labels.split(',') : list(meta.labels)).map(str).filter(Boolean).map((name) => [slugify(name), { name, slug: slugify(name) }])).values()],
       ...placesOf(meta, file), featured: meta.featured === true, draft: meta.draft === true,
       isEvent: Boolean(ev && start),
@@ -371,6 +398,7 @@ export default async function () {
     return { key, url: `/${key}/`, title: str(meta.title), body: block(body.replace(/^\[\[hosting\]\]$/m, hosting)) };
   });
 
+  globalThis.osiCutJobs = [...cutJobs.values()];
   if (problems.length) {
     console.warn(`\n[osi] ${problems.length} problem(s) in content/:\n  - ${problems.join('\n  - ')}\n`);
   }

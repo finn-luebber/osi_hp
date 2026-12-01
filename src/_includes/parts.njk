@@ -2,7 +2,7 @@
 
 {% macro avatar(member, large=false) -%}
 {%- if member.photo -%}
-<img class="osi-avatar{{ ' osi-avatar--large' if large }}" src="{{ member.photo.thumb }}" alt="" width="{{ 96 if large else 48 }}" height="{{ 96 if large else 48 }}" loading="lazy">
+<img class="osi-avatar{{ ' osi-avatar--large' if large }}" src="{{ member.photo.square }}" alt="" width="{{ 96 if large else 48 }}" height="{{ 96 if large else 48 }}" loading="lazy">
 {%- else -%}
 <span class="osi-avatar{{ ' osi-avatar--large' if large }} osi-avatar--empty" aria-hidden="true"></span>
 {%- endif -%}
@@ -11,7 +11,7 @@
 {% macro newsCard(item, media) -%}
 <article class="osi-card{{ ' osi-card--media' if media }}">
 {%- if media -%}
-{%- if item.image -%}<a class="osi-card__image" href="{{ item.url }}" tabindex="-1" aria-hidden="true"><img src="{{ item.image.thumb }}" alt="" loading="lazy"></a>
+{%- if item.image -%}<a class="osi-card__image" href="{{ item.url }}" tabindex="-1" aria-hidden="true"><img src="{{ item.image.wide }}" alt="" width="800" height="450" loading="lazy"></a>
 {%- else -%}<span class="osi-card__image osi-card__image--empty" aria-hidden="true"></span>{%- endif -%}
 {%- endif -%}
 <div class="osi-card__body"><div class="osi-card__meta"><time datetime="{{ item.date }}">{{ item.dateText }}</time>

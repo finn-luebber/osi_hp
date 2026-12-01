@@ -13,7 +13,7 @@ permalink: "{{ member.url }}"
 <article>
   <section class="osi-wrap osi-pagehead osi-pagehead--tight osi-profile">
 {%- if member.photo %}
-    <img class="osi-profile__photo" src="{{ member.photo.thumb }}" alt="Portrait of {{ member.name }}" width="{{ member.photo.width }}" height="{{ member.photo.height }}">
+    <img class="osi-profile__photo" src="{{ member.photo.square }}" alt="Portrait of {{ member.name }}" width="400" height="400">
 {%- else %}
     <span class="osi-profile__photo osi-member__photo--empty" aria-hidden="true"></span>
 {%- endif %}

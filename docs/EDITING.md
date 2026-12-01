@@ -27,6 +27,10 @@ To show it in the large **Featured** band, switch on **Show in the Featured band
 
 They are shown on **Home** only. Open each in **News** and add the areas under **Show on** where it fits; for past talks you can also add the date to remember.
 
+## Pictures in previews and portraits
+
+News cards (homepage and area pages) and the News list show a **cut-out** of the featured picture; portraits are shown as **circles**. By default, the cut-out is chosen automatically: the build looks for the most striking part of the picture, usually people and faces. If a head or something important is cut off anyway, open the news item or team member and choose under **Cut-out of the featured image in previews** (or **Cut-out of the portrait**) which part should stay visible: Top, Top left, Centre, Bottom right and so on. Empty or *Automatic* means automatic. The news page itself always shows the whole picture.
+
 ## Other content
 
 | What | Where in the editor | Notes |

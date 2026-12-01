@@ -21,7 +21,7 @@ permalink: /team/
       <article class="osi-member">
         <a class="osi-member__photo-link" href="{{ member.url }}" tabindex="-1" aria-hidden="true">
 {%- if member.photo %}
-          <img class="osi-member__photo" src="{{ member.photo.thumb }}" alt="" width="{{ member.photo.width }}" height="{{ member.photo.height }}" loading="lazy">
+          <img class="osi-member__photo" src="{{ member.photo.square }}" alt="" width="400" height="400" loading="lazy">
 {%- else %}
           <span class="osi-member__photo osi-member__photo--empty"></span>
 {%- endif %}

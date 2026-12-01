@@ -50,7 +50,7 @@ permalink: "{{ listing.url }}"
 {%- endif %}
       </div>
 {%- if item.image %}
-      <a class="osi-archive__thumb" href="{{ item.url }}" tabindex="-1" aria-hidden="true"><img src="{{ item.image.thumb }}" alt="" loading="lazy"></a>
+      <a class="osi-archive__thumb" href="{{ item.url }}" tabindex="-1" aria-hidden="true"><picture><source media="(max-width: 600px)" srcset="{{ item.image.square }}"><img src="{{ item.image.photo }}" alt="" width="480" height="320" loading="lazy"></picture></a>
 {%- endif %}
     </article>
 {%- endfor %}

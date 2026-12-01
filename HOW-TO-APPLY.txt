@@ -1,0 +1,34 @@
+Update to version 1.9.0: smart cut-outs for news previews and portraits
+(also contains the fix for the "People in this area" columns from 1.8.3)
+
+What it changes
+- News cards (homepage, area pages) and the News list show a cut-out of the featured picture that
+  is chosen automatically during the build: the most striking part, usually people and faces.
+- Portraits (Team page, member pages, homepage and area pages) get the same automatic cut-out.
+- In the editor, news items have a new field "Cut-out of the featured image in previews" and team
+  members a field "Cut-out of the portrait": Automatic (default), or which part stays visible
+  (Top, Top left, Centre, Bottom right ...). Empty means automatic, so existing content needs no change.
+- The news page itself still shows the whole picture.
+- From 1.8.3: people on the area pages in two fixed columns; at most two fields of expertise there.
+
+Files in this folder (code and guides only; no content):
+  admin/cms.yml
+  docs/EDITING.md
+  lib/pictures.js
+  src/_data/site.js
+  src/_includes/parts.njk
+  src/area.njk
+  src/assets/css/site.css
+  src/member.njk
+  src/news-list.njk
+  src/team.njk
+
+How to apply
+1. Copy the folders "admin", "docs", "lib" and "src" from here over the same folders of your
+   repository, so that the files listed above are replaced. Nothing in "content/" is touched:
+   your news, team members, pictures and texts stay as they are.
+2. Commit and push (for example with GitHub Desktop). The site is rebuilt automatically; the
+   first build after the update takes a little longer, because the cut-outs are created once.
+
+Note: if you have changed any of the listed files yourselves since version 1.8.2 (for example
+admin/cms.yml), tell us before replacing them, so the changes can be merged.
