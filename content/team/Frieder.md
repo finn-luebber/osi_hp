@@ -1,6 +1,6 @@
 ---
 name: "Frieder M. Paulus"
-expertise: "Social Neuroscience, Measurement"
+expertise: "Research incentives, Reliability, Measurement"
 institute: "Department of Psychiatry and Psychotherapy"
 photo: "/uploads/snl-people-0V5A4077-1024x683-1.jpeg"
 photo_focus: center
