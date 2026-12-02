@@ -85,3 +85,16 @@
     <a class="osi-link" href="{{ datesUrl }}">{{ box.all }}</a>
   </aside>
 {% endmacro %}
+
+{% macro materials(items) %}
+{%- if items.length %}
+    <section class="osi-materials" aria-labelledby="materials-title">
+      <h2 id="materials-title" class="osi-materials__title">Materials</h2>
+      <ul>
+{%- for m in items %}
+        <li><a href="{{ m.url }}"{{ ' rel="noopener"' | safe if m.external }}>{{ m.title }}</a><span class="osi-materials__meta">{{ m.meta }}</span></li>
+{%- endfor %}
+      </ul>
+    </section>
+{%- endif %}
+{% endmacro %}

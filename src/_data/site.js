@@ -130,6 +130,63 @@ function withCuts(p, focus, kinds) {
   return { ...p, ...cuts, focus };
 }
 
+/* ---------- materials: files in content/files/, published unchanged at /files/ ---------- */
+
+const FILE_TYPES = {
+  pdf: 'PDF', doc: 'Word', docx: 'Word', ppt: 'PowerPoint', pptx: 'PowerPoint', xls: 'Excel', xlsx: 'Excel',
+  odt: 'Text document', odp: 'Presentation', ods: 'Spreadsheet', csv: 'CSV', txt: 'Text', zip: 'ZIP',
+};
+const LARGE_FILE = 20 * 1024 * 1024;
+const files = new Map();
+function prepareFiles() {
+  const dir = path.join(CONTENT, 'files');
+  const jobs = [];
+  for (const name of listFiles(dir, '')) {
+    const ext = (name.match(/\.([a-z0-9]+)$/i) || [])[1]?.toLowerCase();
+    const where = `content/files/${name}`;
+    if (!FILE_TYPES[ext]) { warn(where, `file type not allowed (allowed: ${Object.keys(FILE_TYPES).join(', ')}); not published`); continue; }
+    if (!/^[A-Za-z0-9._-]+$/.test(name)) warn(where, 'name has spaces or special characters; links to it may break – letters, digits, - and _ are safest');
+    const { size } = fs.statSync(path.join(dir, name));
+    if (size > LARGE_FILE) warn(where, `is ${(size / 1048576).toFixed(0)} MB; large files make the repository slow – consider Zenodo or a similar service`);
+    files.set(`/files/${name}`, { url: `/files/${name}`, type: FILE_TYPES[ext], size: sizeText(size) });
+    jobs.push({ src: path.join(dir, name), name });
+  }
+  globalThis.osiFileJobs = jobs;
+}
+function sizeText(bytes) {
+  if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  return `${(bytes / 1048576).toFixed(bytes < 10 * 1048576 ? 1 : 0)} MB`;
+}
+/**
+ * The materials of a box page or news item: files from content/files, or links elsewhere.
+ * The editor stores them as material_1_title, material_1_file, material_1_url … ; files edited by hand
+ * may also use a list "materials" with title, file and url.
+ */
+function materialsOf(meta, where) {
+  const flat = [];
+  for (let n = 1; n <= 20; n++) {
+    const m = { title: meta[`material_${n}_title`], file: meta[`material_${n}_file`], url: meta[`material_${n}_url`] };
+    if (str(m.title) || str(m.file) || str(m.url)) flat.push(m);
+  }
+  return [...flat, ...list(meta.materials)].map((m) => {
+    const title = str(m?.title);
+    const ref = str(m?.file);
+    if (ref) {
+      let key = ref.startsWith('/') ? ref : `/${ref}`;
+      try { key = decodeURI(key); } catch { /* keep as written */ }
+      key = key.replace(/^\/content\/files\//, '/files/');
+      const f = files.get(key);
+      if (!f) { warn(where, `material "${title || ref}": file ${ref} not found in content/files`); return null; }
+      return { title: title || key.split('/').pop(), url: encodeURI(f.url), meta: `${f.type} · ${f.size}` };
+    }
+    const url = safeUrl(m?.url, where);
+    if (!url) { if (title) warn(where, `material "${title}" has neither a file nor a link`); return null; }
+    let meta = 'Link';
+    try { meta = /^https?:/i.test(url) ? `Link · ${new URL(url).host.replace(/^www\./, '')}` : 'Link'; } catch { /* keep "Link" */ }
+    return { title: title || url, url, meta, external: /^https?:/i.test(url) };
+  }).filter(Boolean);
+}
+
 function picture(ref, where, alt = '') {
   const key = str(ref);
   if (!key) return null;
@@ -228,10 +285,12 @@ const linkOf = (l, where) => { const url = safeUrl(l?.url, where); return { text
  */
 function placesOf(meta, file) {
   const known = (p) => { if (PLACES.includes(p)) return true; warn(file, `unknown place "${p}" in show_on`); return false; };
-  const places = meta.show_on !== undefined
-    ? [...new Set(list(meta.show_on).map(str).filter(known))]
+  const chosen = list(meta.show_on).map(str).filter(Boolean);
+  // nothing chosen: the editor's preset (Home) applies; older files with "areas" appear there too
+  const places = chosen.length
+    ? [...new Set(chosen.filter(known))]
     : ['home', ...list(meta.areas).filter((a) => SECTIONS[a])];
-  if (!places.length) warn(file, 'show_on is empty; the news only appears in the full News list');
+  if (!places.length) warn(file, 'show_on has no valid place; the news only appears in the full News list');
   return { places, areas: places.filter((p) => SECTIONS[p]) };
 }
 
@@ -253,6 +312,7 @@ function hostingParagraph() {
 
 export default async function () {
   await preparePictures();
+  prepareFiles();
   const settings = readYaml(path.join(CONTENT, 'settings.yml'));
   const page = (key) => readYaml(path.join(CONTENT, 'pages', `${key}.yml`));
 
@@ -293,7 +353,7 @@ export default async function () {
       title: str(meta.title), date, dateText: fmtDate(date), summary: str(meta.summary), body: block(body),
       image: withCuts(picture(meta.image, file, meta.image_alt), focusOf(meta.image_focus, file), ['wide', 'photo', 'square']),
       labels: [...new Map((typeof meta.labels === 'string' ? meta.labels.split(',') : list(meta.labels)).map(str).filter(Boolean).map((name) => [slugify(name), { name, slug: slugify(name) }])).values()],
-      ...placesOf(meta, file), featured: meta.featured === true, draft: meta.draft === true,
+      ...placesOf(meta, file), featured: meta.featured === true, draft: meta.draft === true, materials: materialsOf(meta, file),
       isEvent: Boolean(ev && start),
     };
     if (item.isEvent) {
@@ -358,7 +418,7 @@ export default async function () {
       if (RESERVED_IDS.includes(id)) id = `${id}-topic`;
       return { id, title: str(meta.title), summary: inline(meta.summary), order: Number(meta.order) || 0,
         picture: picture(meta.picture, file, meta.picture_alt), link: linkOf(meta.link_url ? { text: meta.link_text, url: meta.link_url } : meta.link, file),
-        blocks: foldSections(block(body), meta.fold_sections === true, RESERVED_IDS), body: block(body), area: slug, areaName: name, hidden: meta.hidden === true };
+        blocks: foldSections(block(body), meta.fold_sections === true, RESERVED_IDS), materials: materialsOf(meta, file), body: block(body), area: slug, areaName: name, hidden: meta.hidden === true };
     }).filter((t) => t.title && !t.hidden).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
     for (const t of cards) t.url = `/${slug}/${t.id}/`;
     for (const t of cards) {

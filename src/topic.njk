@@ -6,6 +6,7 @@ pagination:
 permalink: "{{ card.url }}"
 ---
 {% extends "base.njk" %}
+{% import "parts.njk" as parts %}
 {% set current = card.area %}
 {% set pageTitle = card.title + ' – ' + card.areaName %}
 {% set crumbs = [['/', 'Home'], ['/' + card.area + '/', card.areaName], [false, card.title]] %}
@@ -47,6 +48,7 @@ permalink: "{{ card.url }}"
 {{ card.body | safe }}
     </div>
 {%- endif %}
+{{ parts.materials(card.materials) }}
 {%- if card.link.url %}
     <p><a class="osi-btn" href="{{ card.link.url }}">{{ card.link.text }}</a></p>
 {%- endif %}

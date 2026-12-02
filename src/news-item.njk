@@ -6,6 +6,7 @@ pagination:
 permalink: "{{ item.url }}"
 ---
 {% extends "base.njk" %}
+{% import "parts.njk" as parts %}
 {% set current = 'news' %}
 {% set pageTitle = item.title %}
 {% set crumbs = [['/', 'Home'], ['/news/', 'News'], [false, item.title]] %}
@@ -42,6 +43,7 @@ permalink: "{{ item.url }}"
     <div class="osi-article__body osi-prose">
 {{ item.body | safe }}
     </div>
+{{ parts.materials(item.materials) }}
 {%- if item.areas.length %}
     <ul class="osi-chips">
 {%- for a in item.areas %}

@@ -1,34 +1,32 @@
-Update to version 1.9.0: smart cut-outs for news previews and portraits
-(also contains the fix for the "People in this area" columns from 1.8.3)
+Update to version 1.10.0: materials (PDFs and other files, recordings as links)
+Works for repositories on version 1.8.2, 1.8.3 or 1.9.0 (it also contains those updates).
 
 What it changes
-- News cards (homepage, area pages) and the News list show a cut-out of the featured picture that
-  is chosen automatically during the build: the most striking part, usually people and faces.
-- Portraits (Team page, member pages, homepage and area pages) get the same automatic cut-out.
-- In the editor, news items have a new field "Cut-out of the featured image in previews" and team
-  members a field "Cut-out of the portrait": Automatic (default), or which part stays visible
-  (Top, Top left, Centre, Bottom right ...). Empty means automatic, so existing content needs no change.
-- The news page itself still shows the whole picture.
-- From 1.8.3: people on the area pages in two fixed columns; at most two fields of expertise there.
+- New folder content/files/ for materials. Files there are published unchanged at /files/<name>.
+  Allowed: PDF, Word, PowerPoint, Excel, OpenDocument, CSV, text, ZIP. Other types (e.g. HTML, SVG)
+  are not published, for safety; the build log names them. Files over 20 MB are named in the log too.
+- Box pages and news items get a "Materials" list below their text (up to five entries), each with
+  type and size, e.g. "PDF · 2.1 MB", or, for links, the website, e.g. "Link · zenodo.org".
+- In the editor: fields "Material 1: title", "Material 1: file" (uploads go to content/files),
+  "Material 1: or a link instead of a file", and the same for materials 2 to 5.
+- A news item with an empty "Show on" now appears on Home (the editor's preset is not always saved).
+- Contains the earlier updates: smart cut-outs for pictures and portraits (1.9.0) and the
+  people columns on the area pages (1.8.3).
 
 Files in this folder (code and guides only; no content):
-  admin/cms.yml
-  docs/EDITING.md
-  lib/pictures.js
-  src/_data/site.js
-  src/_includes/parts.njk
-  src/area.njk
-  src/assets/css/site.css
-  src/member.njk
-  src/news-list.njk
-  src/team.njk
+  admin/cms.yml, docs/EDITING.md, eleventy.config.js, lib/files.js (new), lib/pictures.js,
+  src/_data/site.js, src/_includes/parts.njk, src/area.njk, src/assets/css/site.css,
+  src/member.njk, src/news-item.njk, src/news-list.njk, src/team.njk, src/topic.njk
 
 How to apply
-1. Copy the folders "admin", "docs", "lib" and "src" from here over the same folders of your
-   repository, so that the files listed above are replaced. Nothing in "content/" is touched:
-   your news, team members, pictures and texts stay as they are.
-2. Commit and push (for example with GitHub Desktop). The site is rebuilt automatically; the
-   first build after the update takes a little longer, because the cut-outs are created once.
+1. Copy everything from this folder (the folders admin, docs, lib, src and the file
+   eleventy.config.js) over your repository, so that the files listed above are replaced.
+   Nothing in content/ is touched: your news, team, pictures and texts stay as they are.
+2. Commit and push. The site is rebuilt automatically.
+3. The folder content/files/ is created by itself with the first upload in the editor.
+   To create it on GitHub instead: open the folder "content", choose Add file › Create new file,
+   type "files/README.md" as the name, write one line (for example "Materials for download") and
+   commit. Then open content/files and use Add file › Upload files.
 
-Note: if you have changed any of the listed files yourselves since version 1.8.2 (for example
-admin/cms.yml), tell us before replacing them, so the changes can be merged.
+Note: if you have changed any of the listed files yourselves (for example admin/cms.yml or
+eleventy.config.js), tell us before replacing them, so the changes can be merged.

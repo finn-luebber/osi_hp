@@ -40,6 +40,21 @@ _shared:
     - { label: "Summary", name: summary, widget: text, hint: "Shown in the box and as the introduction of the box’s page. Links: `[link text](https://address)`" }
     - { label: "Order", name: order, widget: number, value_type: int, default: 100, hint: "Lower numbers come first" }
     - { label: "Text of the box’s page", name: body, widget: markdown, required: false, buttons: [bold, italic, link, heading-two, bulleted-list], editor_components: [image] }
+    - { label: "Material 1: title", name: material_1_title, widget: string, required: false, hint: "Up to five materials, listed below the text with type and size. Give each a title and either a file (PDF, Word, PowerPoint, Excel, CSV, ZIP …), uploaded to content/files, or a link – for recordings, a link to Zenodo, YouTube or similar instead of a file." }
+    - { label: "Material 1: file", name: material_1_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+    - { label: "Material 1: or a link instead of a file", name: material_1_url, widget: string, required: false }
+    - { label: "Material 2: title", name: material_2_title, widget: string, required: false }
+    - { label: "Material 2: file", name: material_2_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+    - { label: "Material 2: or a link instead of a file", name: material_2_url, widget: string, required: false }
+    - { label: "Material 3: title", name: material_3_title, widget: string, required: false }
+    - { label: "Material 3: file", name: material_3_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+    - { label: "Material 3: or a link instead of a file", name: material_3_url, widget: string, required: false }
+    - { label: "Material 4: title", name: material_4_title, widget: string, required: false }
+    - { label: "Material 4: file", name: material_4_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+    - { label: "Material 4: or a link instead of a file", name: material_4_url, widget: string, required: false }
+    - { label: "Material 5: title", name: material_5_title, widget: string, required: false }
+    - { label: "Material 5: file", name: material_5_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+    - { label: "Material 5: or a link instead of a file", name: material_5_url, widget: string, required: false }
     - { label: "Fold all subheadings into sections that open on click", name: fold_sections, widget: boolean, default: false, required: false, hint: "On: every subheading becomes a heading that readers click to open or close the text below it. Off: only subheadings that start with a plus sign fold, for example “+ Past talks” (in Markdown mode: ## + Past talks); the others stay normal subheadings." }
     - { label: "Picture (optional)", name: picture, widget: image, required: false, choose_url: false, hint: "Shown above the text. Best size 1600 × 900 pixels." }
     - { label: "Description of the picture", name: picture_alt, widget: string, required: false }
@@ -62,6 +77,21 @@ collections:
       - { label: "Publication date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false, picker_utc: true }
       - { label: "Short summary", name: summary, widget: text, required: false, hint: "One or two sentences, shown in lists and in the Featured band" }
       - { label: "Text", name: body, widget: markdown, required: false, buttons: [bold, italic, link, heading-two, bulleted-list], editor_components: [image] }
+      - { label: "Material 1: title", name: material_1_title, widget: string, required: false, hint: "Up to five materials, listed below the text with type and size. Give each a title and either a file (PDF, Word, PowerPoint, Excel, CSV, ZIP …), uploaded to content/files, or a link – for recordings, a link to Zenodo, YouTube or similar instead of a file." }
+      - { label: "Material 1: file", name: material_1_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+      - { label: "Material 1: or a link instead of a file", name: material_1_url, widget: string, required: false }
+      - { label: "Material 2: title", name: material_2_title, widget: string, required: false }
+      - { label: "Material 2: file", name: material_2_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+      - { label: "Material 2: or a link instead of a file", name: material_2_url, widget: string, required: false }
+      - { label: "Material 3: title", name: material_3_title, widget: string, required: false }
+      - { label: "Material 3: file", name: material_3_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+      - { label: "Material 3: or a link instead of a file", name: material_3_url, widget: string, required: false }
+      - { label: "Material 4: title", name: material_4_title, widget: string, required: false }
+      - { label: "Material 4: file", name: material_4_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+      - { label: "Material 4: or a link instead of a file", name: material_4_url, widget: string, required: false }
+      - { label: "Material 5: title", name: material_5_title, widget: string, required: false }
+      - { label: "Material 5: file", name: material_5_file, widget: file, required: false, choose_url: false, media_folder: /content/files, public_folder: /files }
+      - { label: "Material 5: or a link instead of a file", name: material_5_url, widget: string, required: false }
       - { label: "Featured image", name: image, widget: image, required: false, choose_url: false, hint: "Best size 1600 × 900 pixels (16:9), main subject in the middle" }
       - { label: "Description of the featured image", name: image_alt, widget: string, required: false }
       - { label: "Cut-out of the featured image in previews", name: image_focus, widget: select, required: false, default: auto, options: [{ label: "Automatic (recommended)", value: auto }, { label: "Top", value: top }, { label: "Top left", value: top-left }, { label: "Top right", value: top-right }, { label: "Centre", value: center }, { label: "Left", value: left }, { label: "Right", value: right }, { label: "Bottom", value: bottom }, { label: "Bottom left", value: bottom-left }, { label: "Bottom right", value: bottom-right }], hint: "News cards and the News list show a cut-out of the picture. Automatic finds the most striking part (usually people). If heads or important parts are cut off, choose which part stays visible. The news page itself always shows the whole picture." }

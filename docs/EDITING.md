@@ -27,6 +27,26 @@ To show it in the large **Featured** band, switch on **Show in the Featured band
 
 They are shown on **Home** only. Open each in **News** and add the areas under **Show on** where it fits; for past talks you can also add the date to remember.
 
+## Materials: PDFs and other files, recordings
+
+Box pages and news items can list up to five **materials** below their text, each with its type and size (for example "PDF · 2.1 MB") or, for links, the website it leads to.
+
+**In the editor:** fill in **Material 1: title**, then either **Material 1: file** (Choose a file › Upload) or **Material 1: or a link instead of a file**. Use Material 2 to 5 for more. Uploaded files are saved in `content/files/` and published unchanged at `/files/<name>`.
+
+- **Allowed file types:** PDF, Word, PowerPoint, Excel, OpenDocument, CSV, text and ZIP. Other types (for example HTML or SVG) are not published, for safety; the build log names them.
+- **File names:** letters, digits, `-` and `_` are safest; the editor cleans up names by itself when uploading.
+- **Size:** files over 20 MB are named in the build log. Recorded lectures do not belong in the repository: upload them to Zenodo (citable, with a DOI), YouTube, Vimeo or a university service, and enter the link instead.
+- **In the text:** a file can also be linked anywhere in a text, e.g. `[Slides (PDF, 2 MB)](/files/2026-01-talk-slides.pdf)`.
+
+**Without the editor:** put the file into `content/files/` (GitHub › Add file › Upload files), and add to the page's front matter:
+
+```
+material_1_title: "Slides of the talk"
+material_1_file: /files/2026-01-talk-slides.pdf
+material_2_title: "Recording on Zenodo"
+material_2_url: "https://zenodo.org/records/…"
+```
+
 ## Pictures in previews and portraits
 
 News cards (homepage and area pages) and the News list show a **cut-out** of the featured picture; portraits are shown as **circles**. By default, the cut-out is chosen automatically: the build looks for the most striking part of the picture, usually people and faces. If a head or something important is cut off anyway, open the news item or team member and choose under **Cut-out of the featured image in previews** (or **Cut-out of the portrait**) which part should stay visible: Top, Top left, Centre, Bottom right and so on. Empty or *Automatic* means automatic. The news page itself always shows the whole picture.
@@ -71,5 +91,6 @@ All content is plain text in the folder `content/`, so it can also be edited in 
 | `content/topics/<area>/` | one file per box |
 | `content/pages/` | page texts |
 | `content/uploads/` | pictures |
+| `content/files/` | materials (PDFs and other documents) |
 
 If a file has a mistake (missing date, picture not found, wrong link address), the website is still built, without that part; the build log lists the problem.
