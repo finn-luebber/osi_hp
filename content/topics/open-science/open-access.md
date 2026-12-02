@@ -34,7 +34,9 @@ https://doaj.org/
 https://open-access.network/informieren/publizieren/preprints
 https://www.fosteropenscience.eu/learning/sharing-preprints/#/id/5ac23bbcdd1827131b90e79d
 
-## + Deceptive publishing
+## + Deceptive Publishing
+
+https://osiglobal.org/2019/03/19/osi-brief-deceptive-publishing/
 
 ## Open access resources at the University of Lübeck
 
