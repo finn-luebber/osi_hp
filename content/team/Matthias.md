@@ -2,7 +2,8 @@
 name: "Matthias König"
 expertise: "Open Research Software, Reproducible Computational Research, Fair Data, Open Biomedical Data & Databases, Open Science Education"
 institute: "First Department of Medicine"
-photo: "content/uploads/Koenig.png" 
+photo: "/uploads/Koenig.png" 
+photo_focus: auto
 order: 20
 area_open_science: "head"
 area_citizen_science: "member"
