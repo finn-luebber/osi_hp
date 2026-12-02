@@ -17,3 +17,6 @@ Matthias is a data scientist, computational modeler and bioinformatician. He app
 
 ## In the Initiative 
 In the Open Science Iniatiative Matthias work serves as a role model for how modern data sharing tools can benefit open research in the biomedoical sciences. He works on implementing open science practices in education and lobbies for introducing open science ambassadors at the University of Lübeck.
+
+Homepage: https://livermetabolism.com
+Email: matthias.koenig@uni-luebeck.de
