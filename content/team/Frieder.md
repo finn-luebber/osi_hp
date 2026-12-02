@@ -12,7 +12,7 @@ area_metascience: "member"
 
 
 ## Background
-Frieder is a porfessor for Computational Psychiatry at the Department of Psychiatry and Psychotherapy at the University of Lübeck. Frieder studied psychology and did his PhD in fMRI research in psychiatry. During the PhD, failed attempts to replicate at this time prominent findings led to an increasing interest in how research is done, not just what it finds. 
+Frieder is a professor for Computational Psychiatry at the Department of Psychiatry and Psychotherapy at the University of Lübeck. Frieder studied psychology and did his PhD in fMRI research in psychiatry. During the PhD, failed attempts to replicate at this time prominent findings led to an increasing interest in how research is done, not just what it finds. 
 
 ## Ongoing research
 How people engage in social interaction and how they build social connections with their environment is critical for mental health. By the means of novel experimental designs and with the analyses of neural as well as various behavioural data sources his work aims at improving the understanding of the processes, that help building meaningful social relations and that contribute to psychopathologies. In his lab they focus on building socially interactive environments in the restricted neuroscience environments. 
