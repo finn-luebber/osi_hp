@@ -4,9 +4,11 @@ summary: "Free access to research results for everyone. In our campus survey, fu
 order: 10
 ---
 
+## Why open access?
+
 Open access means that research results can be read by anyone, free of charge and without technical barriers. Readers do not need a subscription, and authors usually keep the right to share and reuse their own work. Open access also helps research itself: openly available articles are easier to find, read, check and build on. Many funders, including the DFG and the EU's Horizon Europe programme, now expect the results of the projects they fund to be published open access.
 
-## Why open access?
+## How to open Access?
 
 Publications are defined ‘open access' when they are downloadable free of cost and without any legal or technical barriers. The advantage is that a more equitable system of access to knowledge is provided. 
 
