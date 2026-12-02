@@ -1,6 +1,6 @@
 ---
 title: "Open access"
-summary: "Free access to research results for everyone. Here we provide some information on open access principles and practices"
+summary: "Free access to research results for everyone. Here we provide information on open access principles and practices."
 order: 10
 ---
 
