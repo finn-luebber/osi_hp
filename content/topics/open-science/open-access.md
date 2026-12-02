@@ -1,30 +1,45 @@
 ---
 title: "Open access"
-summary: "Free access to research results for everyone. In our campus survey, funding was named most often as what it would take to publish more open access (n = 118)."
+summary: "Free access to research results for everyone. In our campus survey, funding was named most often as what it would take to publish more open access. Here we provide some information on open access principles and practices"
 order: 10
-fold_sections: true
 ---
 
-Open access means that research results can be read by anyone, free of charge and without technical barriers. Readers do not need a subscription, and authors usually keep the right to share and reuse their own work. Open the sections below to read more.
+Open access means that research results can be read by anyone, free of charge and without technical barriers. Readers do not need a subscription, and authors usually keep the right to share and reuse their own work. Open access also helps research itself: openly available articles are easier to find, read, check and build on. Many funders, including the DFG and the EU's Horizon Europe programme, now expect the results of the projects they fund to be published open access.
 
 ## Why open access?
 
-Research paid for by the public should be available to the public – to patients, practitioners, teachers, journalists and researchers at institutions that cannot afford every subscription.
+Publications are defined ‘open access' when they are downloadable free of cost and without any legal or technical barriers. The advantage is that a more equitable system of access to knowledge is provided. 
 
-Open access also helps research itself: openly available articles are easier to find, read, check and build on. Many funders, including the DFG and the EU's Horizon Europe programme, now expect the results of the projects they fund to be published open access.
-
-## How to do open access?
-
-There are several routes, and they can be combined:
-
-- **Gold:** the article is free to read in the journal itself, often paid for by a publication fee.
-- **Green:** the authors place a version of the article in a repository, sometimes after an embargo.
-- **Diamond:** the journal is free for readers and for authors.
+Two routes to open access can be distinguished: The gold route to open access means that the publication is immediately free to access via the journal’s website. The journals, in this case, can either be fully open access journals (where all content is published open access) or hybrid journals (subscription-based journals with the option to publish open access). Gold open access typically requires an article processing charge. The green route to open access (also known as self-archiving) means that researchers place the preprint or post-print version of their manuscript into a repository. In this case, the open access policy of the journal that publishes the article must be considered. 
 
 Before you submit, check the journal's open access policy and your funder's requirements. Preprints, for example on [bioRxiv](https://www.biorxiv.org) or [PsyArXiv](https://psyarxiv.com), make results available even before peer review.
 
+## + Further information
+
+https://open-access.network/startseite
+https://www.fosteropenscience.eu/learning/open-access-publishing/#/id/5a326071c2af651d1e3b1c14
+https://youtu.be/hX80ywbzUgg
+https://thinkchecksubmit.org/journals/
+https://www.unesco.org/en/articles/unescos-open-access-oa-curriculum-now-online
+https://ag-openscience.de/open-access/
+
+## + List of Open Access Journals
+
+https://doaj.org/
+
+## + Sharing Preprints
+
+https://open-access.network/informieren/publizieren/preprints
+https://www.fosteropenscience.eu/learning/sharing-preprints/#/id/5ac23bbcdd1827131b90e79d
+
+## + Deceptive publishing
+
 ## Open access resources at the University of Lübeck
 
-[HOW THE UNIVERSITY SUPPORTS OPEN ACCESS: publication fund, open access policy, the university's repository, agreements with publishers, and who to contact.]
+Here you can find the slides of the talk about Open Access at the UzL by Inga Larres and Lena Rademacher and a visualization of how Open Access publications can be realized at the University of Luebeck.
 
-In our campus survey, funding was named most often as what it would take to publish more open access (n = 118). If you have questions, write to us at [open.science@uni-luebeck.de](mailto:open.science@uni-luebeck.de).
+- Vortrag_Open_Access_at_UzL
+
+- Open Access_at_University_of_Lübeck_2024
+
+If you have questions, write to us at [open.science@uni-luebeck.de](mailto:open.science@uni-luebeck.de).
