@@ -42,8 +42,8 @@ https://osiglobal.org/2019/03/19/osi-brief-deceptive-publishing/
 
 Here you can find the slides of the talk about Open Access at the UzL by Inga Larres and Lena Rademacher and a visualization of how Open Access publications can be realized at the University of Luebeck.
 
-- Vortrag_Open_Access_at_UzL
+[Slides of the talk (PDF, 2 MB)](/files/Open_Access_at_UzL_Talk_241030.pdf)
 
-- Open Access_at_University_of_Lübeck_2024
+[Flow-Chart for how to Open Acces at the University of Lübeck (PDF, 800 KB)](/files/Open_Access_at_UzL_FlowChart_2024_1.pdf)
 
 If you have questions, write to us at [open.science@uni-luebeck.de](mailto:open.science@uni-luebeck.de).
