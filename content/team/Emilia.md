@@ -3,7 +3,7 @@ name: "Emilia Greif"
 expertise: "Self Belief Formation, Citizen Science"
 institute: "Department for Psychiatry and Psychotherapy"
 photo: "uploads/Emilia_Portrait.jpg" 
-order: 50
+order: 20
 area_open_science: "member"
 area_citizen_science: "head"
 area_metascience: "none"
