@@ -6,6 +6,8 @@ image: /uploads/Ambassade_de_France_en_Allemagne.svg_.png
 labels: "Collaboration"
 show_on:
   - home
+  - metascience
+featured: true
 ---
 
 **Participation of the Open Science Initiative Lübeck (Sören Krach) at the French embassy in Berlin on “Making the Invisible Visible: a French-German Dialogue on the Place of Women in Science”**

@@ -4,8 +4,9 @@ date: "2026-05-11"
 labels: "Collaboration"
 show_on:
   - home
+  - metasience
 featured: false
 draft: false
 ---
 
-Finn Lübber and Sören Krach from the Open Science Initiative (OSI) Lübeck discussed recent evaluations of the funding program at the StIL with members of the foundation.
+Finn Lübber and Sören Krach from the Open Science Initiative (OSI) Lübeck discussed recent evaluations of the funding program at the StIL with members of the foundation. They discussed ongoing collaborations and general issues in research funding. 

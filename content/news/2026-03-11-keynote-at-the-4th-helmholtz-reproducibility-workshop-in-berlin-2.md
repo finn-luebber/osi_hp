@@ -6,6 +6,7 @@ image: /uploads/markus-winkler-jF1CqFpE62k-unsplash-scaled.jpg
 labels: "Media"
 show_on:
   - home
+  - metascience
 ---
 
 Our research paper “[Lottery before peer review is associated with increased female representation and reduced estimated economic cost in a German funding line](https://www.nature.com/articles/s41467-025-65660-9)” has attracted some press coverage and stirred some new collaborations. 

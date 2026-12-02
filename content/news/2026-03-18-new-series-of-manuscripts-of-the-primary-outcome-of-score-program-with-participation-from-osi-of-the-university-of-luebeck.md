@@ -6,6 +6,7 @@ image: /uploads/4c6b1657-214e-439d-bca4-14c07a01ed72.webp
 labels: "Publications"
 show_on:
   - home
+  - open science
 ---
 
 ### New series of Manuscripts of the primary outcome of SCORE program with participation from OSI of the University of Luebeck
