@@ -4,7 +4,7 @@ expertise: "Open Research Data & Software, Reproducible Computational Research, 
 institute: "First Department of Medicine"
 photo: "/uploads/Koenig.png" 
 photo_focus: auto
-order: 20
+order: 10
 area_open_science: "head"
 area_citizen_science: "member"
 area_metascience: "none"
