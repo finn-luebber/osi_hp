@@ -1,6 +1,8 @@
 ---
 title: "Meeting with “Stiftung Innovation in der Hochschullehre (StIL)”"
 date: "2026-05-11"
+image: "/uploads/StIHl_Logo.png"
+image_alt: "Logo Stiftung Innovation in der Hochschullehre"
 labels: "Collaboration"
 show_on:
   - home
