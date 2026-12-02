@@ -1,12 +1,12 @@
 ---
 title: "Open access"
-summary: "Free access to research results for everyone. In our campus survey, funding was named most often as what it would take to publish more open access. Here we provide some information on open access principles and practices"
+summary: "Free access to research results for everyone. Here we provide some information on open access principles and practices"
 order: 10
 ---
 
 ## Why open access?
 
-Open access means that research results can be read by anyone, free of charge and without technical barriers. Readers do not need a subscription, and authors usually keep the right to share and reuse their own work. Open access also helps research itself: openly available articles are easier to find, read, check and build on. Many funders, including the DFG and the EU's Horizon Europe programme, now expect the results of the projects they fund to be published open access.
+Open access means that research results can be read by anyone, free of charge and without technical barriers. Readers do not need a subscription, and authors usually keep the right to share and reuse their own work. Open access also helps research itself: openly available articles are easier to find, read, check and build on. Many funders, including the DFG and the EU's Horizon Europe programme, now expect the results of the projects they fund to be published open access. While in our campus survey, more financial ressources was named most often as what it would take to publish more open Access we think it is Always valuable to provide ressources and information on this topic for everyone. 
 
 ## How to open Access?
 
