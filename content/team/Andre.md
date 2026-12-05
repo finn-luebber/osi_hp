@@ -1,6 +1,6 @@
 ---
 name: "André Calero-Valdez"
-expertise: "Human-computer interaction, Usable safety, Simulation, Automating open science"
+expertise: "Human-computer interaction, Usable safety, Reproducible research, Research software"
 institute: "Institute of Human-Centered Interactive Systems (IMIS)"
 photo: "/uploads/Andre-Calero-Valdez-scaled.jpg"
 order: 10
@@ -10,12 +10,17 @@ area_metascience: "none"
 ---
 
 ## Background
-André is a professor at the Institute for Multimedia and Interactive Systems at the University of Lübeck since March 2022. He studied computer science and did an interdisciplinary doctorate in psychology. Before coming to Lübeck, he led a junior research group at RWTH Aachen University, where he was an academic Oberrat from 2018.
+André is Professor of Human-Computer Interaction and Usable Safety Engineering at the University of Lübeck since 2022. He studied computer science and did an interdisciplinary doctorate in psychology. Before coming to Lübeck, he led a junior research group at RWTH Aachen University.
 
 ## Ongoing research
-His research asks how technology must be designed so that using it is safe: for its users, for their health, for the environment and for society. He is fascinated by how people and technology can complement each other and achieve more together than either could alone, and his group works to show that this interaction demonstrably helps. To do so, they combine theoretical, empirical and simulation methods.
+His research asks how technology must be designed so that using it is safe: for its users, for their health, for the environment and for society. He works on recommender systems, social media, information visualization and technology acceptance, and combines methods from computer science, psychology and computational social science, including simulation.
 
-## In the initiative
-André co-leads the Open Science area. His interest in open science grew out of his everyday work: as a computer scientist he analysed data in R rather than with point-and-click tools, wrote analyses before the data were collected, and found that reproducibility and open source were already part of his field. Together with Lilian Kojan he won the first Open Science Award of the University of Lübeck in 2022, for a preregistered, open-access study with open data, open code and a companion website. He spoke about automating open science in the Open Science Talks in 2023 and opened the award evening at the Night of Open Knowledge in 2026 with a talk on open science and the work of OSI Lübeck.
+## Open science in his work
+- **Reproducibility in visualization research.** Studies of spatio-temporal and geographic visualizations often take place in real-world settings that cannot be repeated. André and colleagues argue that such work should aim for reproducibility, where others can check the findings from the same data and code, and propose a workflow for it ([BELIV 2018](https://www.calerovaldez.com/publication/beliv2018/)).
+- **Reproducible reporting.** He shows how analyses written in RMarkdown and shared on the OSF make reproducible research simple ([HCII 2020](https://www.calerovaldez.com/publication/calero2020making/)).
+- **Open-source research software.** He is one of the authors of [SEMinR](https://cran.r-project.org/package=seminr), an R package for building and estimating structural equation models with PLS-SEM or covariance-based methods.
+- **Open data.** He co-authored a proposal for solving the data-sharing problem in social media analytics ([Social Science Computer Review, 2021](https://www.calerovaldez.com/publication/_final/assenmacher2021benchmarking/)).
 
-Homepage: https://www.imis.uni-luebeck.de/de/institut/team/andre-calero-valdez
+In the initiative, André co-leads the Open Science area.
+
+Homepage: https://www.calerovaldez.com/
