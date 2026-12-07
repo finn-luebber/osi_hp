@@ -4,7 +4,7 @@ date: 2026-12-02                       # publication date (year-month-day)
 summary: "Arbeit an einem eigenen technisch-physikalischen Projekt gemeinsam mit den Mitarbeitenden des LiLa der Schüler:innenakademie"
 
 # Picture: a file in content/uploads/ (1600 × 900 pixels is ideal) and a short description
-image: /uploads/example-citizen-science.jpg
+image: content/uploads/Logo_LiLa_630x300.png
 image_alt: "LiLa Logo"
 image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
 
