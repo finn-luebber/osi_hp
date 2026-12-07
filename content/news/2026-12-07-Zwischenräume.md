@@ -4,8 +4,8 @@ date: 2026-12-07
 summary: "3 Impulsvorträge zum Thema *Mythos Testosteron* im Rahmen der Veranstaltungsreihe Zwischenräume des Sonderforschungsbereiches Sexdiversity."
 
 # Picture: a file in content/uploads/ (1600 × 900 pixels is ideal) and a short description
-image: /uploads/example-citizen-science.jpg
-image_alt: "Illustration: many coloured dots on light blue"
+image: content/uploads/Screenshot 2026-12-07 121111.png
+image_alt: "Invitation to the next Zwischenräume talk"
 image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
 
 labels: "Events, Citizen Science"      # separated by commas
