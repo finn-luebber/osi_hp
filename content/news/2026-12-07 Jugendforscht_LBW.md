@@ -3,6 +3,13 @@ title: "Jugend forscht Landeswettbewerbstag"
 date: 2026-12-02                       # publication date (year-month-day)
 summary: "Die eingeladenen Teams präsentieren ihre Projekte beim Landeswettbewerb Schleswig-Holstein."
 
+# Picture: a file in content/uploads/ (1600 × 900 pixels is ideal) and a short description
+image: content/uploads/csm_Jugend_forscht_Motiv_2027_quer_2480x1653px_98ab2ebb59.webp
+image_alt: "Jugend forscht Wettbewerb 2027"
+image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
+
+labels: "Events, Citizen Science"      # separated by commas
+
 # Where it appears (one or more): home, open-science, citizen-science, metascience
 show_on:
   - home
