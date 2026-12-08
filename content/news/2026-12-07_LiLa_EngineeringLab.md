@@ -15,7 +15,7 @@ show_on:
   - home
   - citizen-science
 
-featured: true                         # big "Featured" band on every page chosen under show_on
+featured: false                        # big "Featured" band on every page chosen under show_on
 draft: false                           # true = saved, but not shown on the site
 
 # The date to remember: shown in the Upcoming boxes of Home and Citizen Science until it has passed
