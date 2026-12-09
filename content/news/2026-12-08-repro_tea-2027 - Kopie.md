@@ -22,7 +22,7 @@ draft: false                           # true = saved, but not shown on the site
 # The date to remember: shown in the Upcoming boxes of Home and Citizen Science until it has passed
 date_to_remember: true
 event_type: talk                      # talk, workshop, conference, deadline, award or other (= "Event")
-event_start: 2027-12-16
+event_start: 2026-12-16
 # event_end: 2027-03-21                # only if it runs over several days
 event_time: "9 am to 10 am"
 event_place: "Online"
