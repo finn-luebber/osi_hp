@@ -2,7 +2,7 @@
 
 title: "Talk at the AFIRE Experimental Funders Group"
 date: 2026-12-09                       # publication date (year-month-day)
-summary: "On January 14, Sören and Finn will present the findings from the evaluation of the lottery-first approach to research funding together with Marieke Rother from the Stiftung Innovation in der Hochschullehre"
+summary: "On December 16, Sören and Finn will present the findings from the evaluation of the lottery-first approach to research funding together with Marieke Rother from the Stiftung Innovation in der Hochschullehre"
 
 # Picture: a file in content/uploads/ (1600 × 900 pixels is ideal) and a short description
 image: 
@@ -16,7 +16,7 @@ show_on:
   - home
   - metascience
 
-featured: true                         # big "Featured" band on every page chosen under show_on
+featured: false                         # big "Featured" band on every page chosen under show_on
 draft: false                           # true = saved, but not shown on the site
 
 # The date to remember: shown in the Upcoming boxes of Home and Citizen Science until it has passed
@@ -38,7 +38,7 @@ material_4_title: "Villum Foundation"
 material_4_url: "https://villumfonden.dk/en"
 ---
 
-On **Wednesday, 16 December 2027**, Sören and Finn will present results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They will be joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods.
+On **Wednesday, 16 December 2027**, Sören and Finn will present results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They will be joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods. This meeting is for funders and by invitation only.
 
 
 
