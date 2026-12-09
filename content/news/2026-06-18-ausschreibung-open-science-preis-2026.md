@@ -3,29 +3,33 @@ title: "Ausschreibung Open Science Preis 2026"
 date: "2026-06-18"
 image: "/uploads/trophy-g9173743d2_1920-e1646650492301.jpg"
 image_alt: "Trophy"
-labels: "News"
+labels: "Open Science, Events, Deadline"
 show_on:
   - home
-  - open-science
+  - open-Science
+
 draft: false
+
+# The date to remember: shown in the Upcoming boxes of Home and Citizen Science until it has passed
+date_to_remember: true
+event_type: talk                      # talk, workshop, conference, deadline, award or other (= "Event")
+event_start: 2026-08-31
+# event_end: 2027-03-21                # only if it runs over several days
+
 ---
 
 Ausschreibung Open Science Preis 2026
-
  
 
 Mit dem Open Science Preis der Universität zu Lübeck wird ein Projekt aus dem Bereich Forschung und Lehre prämiert, das sich in den Open Science Bereichen Transparenz, Reproduzierbarkeit, Wiederverwendbarkeit und/oder offener Kommunikation hervorgetan hat. Dabei ist es über die Standards des jeweiligen Feldes hinausgegangen oder hat Mittel geschaffen, diese Standards zu erhöhen oder leichter erreichbar zu machen. Eingereichte Bewerbungen werden von einer Kommission mit Vertreter*innen aus den Bereichen Biologie, Medizin, Psychologie, Biostatistik und Informatik, einer studentischen Vertretung sowie einer Vertretung aus dem Center for Doctoral Studies gesichtet und bewertet.
 
  
-
 Der Preis ist mit 1000,- Euro dotiert. Das Preisgeld ist zur persönlichen Verwendung der/des Preisträgerin/Preisträgers gedacht und richtet sich an Einzelpersonen oder Gruppen mit einer Affiliation zur Universität zu Lübeck oder dem Universitätsklinikum Schleswig-Holstein (UKSH), Campus Lübeck. Für Beschäftigte ist das Preisgeld, das über das Gehalt ausbezahlt würde, steuerpflichtig.
 
  
-
 Das Datum der Veröffentlichung soll nicht vor dem 01. Januar 2023 gelegen haben. Bewerbungen müssen bis zum 31. August 2026 unter der E-Mail open.science@uni-luebeck.de eingereicht werden und sollen Folgendes beinhalten:
 
  
-
 Einen Link zum Projekt bzw. eine PDF-Datei des Projekts
 Eine kurze Zusammenfassung des Projekts (200-250 Worte)
 Eine kurze Begründung, warum das Projekt ausgezeichnet werden sollte (200-250 Worte)
@@ -34,19 +38,15 @@ Eine kurze Begründung, warum das Projekt ausgezeichnet werden sollte (200-250 W
 Ausschreibung Open Science Preis für studentisches Engagement 2026
 
  
-
 Dieses Jahr wird zum zweiten Mal ein Open Science Preis für Student*innen verliehen. Er hat zum Ziel, studentisches Engagement für Open Science sichtbar zu machen.
 
  
-
 Mit dem Open Science Preis für studentisches Engagement wird ein Projekt aus dem Bereich Forschung und Lehre prämiert, das sich in den Open-Science-Bereichen Transparenz, Reproduzierbarkeit, Wiederverwendbarkeit und/oder offener Kommunikation hervorgetan hat. Auszeichnungswürdige Projekte umfassen Abschlussarbeiten und/oder andere Formen des  studentischen Engagements in Forschung und Lehre, welche über die Standards studentischen Engagements hinausgehen oder Mittel schaffen, Standards zu erhöhen oder leichter erreichbar zu machen. Eingereichte Bewerbungen werden von einer Kommission mit Vertreter*innen aus den Bereichen Biologie, Medizin, Psychologie, Biostatistik und Informatik, einer studentischen Vertretung sowie einer Vertretung aus dem Center for Doctoral Studies gesichtet und bewertet.
 
  
-
 Der Preis ist mit 1000,- Euro dotiert. Das Preisgeld ist zur persönlichen Verwendung der/des Preisträgerin/Preisträgers gedacht und richtet sich an Einzelpersonen oder Gruppen von Student*innen der Universität zu Lübeck. Für Beschäftigte ist das Preisgeld, das über das Gehalt ausbezahlt würde, steuerpflichtig.
 
  
-
 Das Projekt sollte nicht vor dem 01. Januar 2023 (bei Abschlussarbeiten das Einreichungsdatum) abgeschlossen worden sein. Bewerbungen müssen bis zum 31. August 2026 unter der E-Mail-Adresse open.science@uni-luebeck.de eingereicht werden und sollen Folgendes beinhalten:
 
  
