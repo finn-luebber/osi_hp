@@ -1,0 +1,29 @@
+# One-off: turns the old setting "featured: true" into "Featured on" (the same pages as before),
+# so that featured news can be chosen page by page in the editor.
+# Start it under Actions › "Turn old featured settings into Featured on" › Run workflow.
+name: Turn old featured settings into Featured on
+on:
+  workflow_dispatch:
+permissions: { contents: write, actions: write }
+concurrency: { group: migrate, cancel-in-progress: false }
+jobs:
+  migrate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Migrate
+        run: node tools/migrate-featured.js
+      - name: Save and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/news
+          if git diff --cached --quiet; then echo "Nothing to change."; exit 0; fi
+          git commit -m "Turn old featured settings into Featured on"
+          git push
+          gh workflow run build.yml --ref "$GITHUB_REF_NAME"

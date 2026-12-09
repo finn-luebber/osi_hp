@@ -130,6 +130,15 @@ It needs the old site's standard WordPress interface (`/wp-json/`). If the impor
 
 Run the import **before** the old site is switched off or osi-luebeck.de is pointed to the new site.
 
+## Featured news page by page (from version 1.11, once)
+
+Since version 1.11, news are featured page by page ("Featured on"). Older news with the setting `featured: true` stay featured on every page they are shown on, so nothing changes on the site after the update. To turn that old setting into "Featured on" with exactly the same pages, run the migration once:
+
+- **On GitHub:** Actions › **Turn old featured settings into Featured on** › **Run workflow**. It saves the changed news and starts the build.
+- **On your own computer:** `node tools/migrate-featured.js`, then commit and push.
+
+Running it again does no harm. Until it has run, the build log reminds you with "… news use the old setting featured: true".
+
 ## Legal pages
 
 - **Privacy policy:** the paragraph about visiting the website depends on the hosting. The build picks it by itself: GitHub Pages, GitLab Pages on gitlab.com, or a web server (your own server, or GitLab Pages on a university GitLab). For a web server, fill in its operator and how long its log files are kept in `content/pages/privacy-hosting.yml` (or in the editor under Page texts); until then the build log reminds you. To choose by hand, set the variable `OSI_HOSTING` to `github`, `gitlab_com` or `server`.

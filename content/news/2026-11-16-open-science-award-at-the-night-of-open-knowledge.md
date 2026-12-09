@@ -8,7 +8,9 @@ labels: "Events"
 show_on:
   - home
   - open-science
-featured: true
+featured_on:
+  - home
+  - open-science
 draft: false
 ---
 
