@@ -294,6 +294,28 @@ function placesOf(meta, file) {
   return { places, areas: places.filter((p) => SECTIONS[p]) };
 }
 
+/**
+ * Where a news item is featured (the large band): "featured_on" lists the pages, chosen one by one.
+ * Older files only have "featured: true"; they stay featured on every page they are shown on,
+ * until the migration (tools/migrate-featured.js) turns that into a "featured_on" list.
+ */
+function featuredPlacesOf(meta, places, file) {
+  const chosen = list(meta.featured_on).map(str).filter(Boolean);
+  if (chosen.length) {
+    return [...new Set(chosen.filter((p) => {
+      if (PLACES.includes(p)) return true;
+      warn(file, `unknown place "${p}" in featured_on`);
+      return false;
+    }))];
+  }
+  if (meta.featured === true) {
+    legacyFeatured.push(file);
+    return places;
+  }
+  return [];
+}
+const legacyFeatured = [];
+
 /* ---------- privacy policy: the hosting paragraph fits where the site is hosted ---------- */
 
 function hostingParagraph() {
@@ -311,6 +333,7 @@ function hostingParagraph() {
 /* ---------- build everything ---------- */
 
 export default async function () {
+  legacyFeatured.length = 0;
   await preparePictures();
   prepareFiles();
   const settings = readYaml(path.join(CONTENT, 'settings.yml'));
@@ -353,7 +376,7 @@ export default async function () {
       title: str(meta.title), date, dateText: fmtDate(date), summary: str(meta.summary), body: block(body),
       image: withCuts(picture(meta.image, file, meta.image_alt), focusOf(meta.image_focus, file), ['wide', 'photo', 'square']),
       labels: [...new Map((typeof meta.labels === 'string' ? meta.labels.split(',') : list(meta.labels)).map(str).filter(Boolean).map((name) => [slugify(name), { name, slug: slugify(name) }])).values()],
-      ...placesOf(meta, file), featured: meta.featured === true, draft: meta.draft === true, materials: materialsOf(meta, file),
+      ...placesOf(meta, file), draft: meta.draft === true, materials: materialsOf(meta, file),
       isEvent: Boolean(ev && start),
     };
     if (item.isEvent) {
@@ -366,6 +389,7 @@ export default async function () {
       item.eventDay = d; item.eventMonth = `${MONTHS[m - 1].slice(0, 3)} ${y}`; item.eventShort = fmtShort(start);
       item.eventLine = [item.eventTypeName, item.eventDateText, item.eventTime, item.eventPlace].filter(Boolean);
     }
+    item.featuredOn = featuredPlacesOf(meta, item.places, file);
     if (!item.title) warn(file, 'no title');
     return item;
   }).filter((n) => n.title && n.date && !n.draft)
@@ -378,7 +402,8 @@ export default async function () {
 
   // place: 'home' or an area. A news item shows up in the boxes of every place chosen for it.
   const at = (place) => (n) => n.places.includes(place);
-  const featuredFor = (place) => news.find((n) => n.featured && at(place)(n)) || null;
+  // each page shows its newest news featured there
+  const featuredFor = (place) => news.find((n) => n.featuredOn.includes(place)) || null;
   const latestFor = (place) => news.filter(at(place)).slice(0, 3);
   const upcoming = news.filter((n) => n.isEvent && !n.eventPast).sort((a, b) => a.eventStart.localeCompare(b.eventStart) || a.slug.localeCompare(b.slug));
   const upcomingFor = (place) => upcoming.filter(at(place)).slice(0, 8);   // three are shown; the rest stand by in case dates pass before the next build
@@ -458,6 +483,9 @@ export default async function () {
     return { key, url: `/${key}/`, title: str(meta.title), body: block(body.replace(/^\[\[hosting\]\]$/m, hosting)) };
   });
 
+  if (legacyFeatured.length) {
+    console.warn(`[osi] ${legacyFeatured.length} news use the old setting "featured: true" (featured on every page they are shown on). Run the migration once to turn it into "Featured on": Actions › "Turn old featured settings into Featured on", or node tools/migrate-featured.js.`);
+  }
   globalThis.osiCutJobs = [...cutJobs.values()];
   if (problems.length) {
     console.warn(`\n[osi] ${problems.length} problem(s) in content/:\n  - ${problems.join('\n  - ')}\n`);

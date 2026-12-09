@@ -21,7 +21,11 @@ About two minutes later:
 - until the date has passed, it can appear in the **Upcoming** box of every place chosen: the homepage and/or the pages of the chosen areas (each box lists its next three dates),
 - on the News page it shows the date in a block on the left, which turns grey once the date has passed.
 
-To show it in the large **Featured** band, switch on **Show in the Featured band**; it then appears in the band of every place chosen under **Show on**. A news item marked **Draft** is saved but not shown.
+To show it in the large **Featured** band, choose the pages under **Featured on**: Home, Open Science, Citizen Science and/or Meta Science, each independently – for example only Citizen Science. Leave it empty for no band. Each page shows its newest news featured there; usually choose pages that are also under **Show on**. A news item marked **Draft** is saved but not shown.
+
+## Featured news from before version 1.11
+
+Older news had one switch, "Show in the Featured band", that featured them on every page they were shown on. They keep doing so until the one-off migration has run (see docs/HOSTING.md); after that, their pages are listed under **Featured on** and can be changed one by one. Until then, the editor shows **Featured on** empty for them, and emptying it does not remove them from the band.
 
 ## News brought over from the old website
 
