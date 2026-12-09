@@ -1,6 +1,6 @@
 ---
 name: "Sören Krach"
-expertise: "Social Neuroscience, Belief Formation"
+expertise: "Social Neuroscience, Meta Science"
 institute: "Department of Psychiatry and Psychotherapy"
 photo: "/uploads/krach.jpg"
 order: 40
