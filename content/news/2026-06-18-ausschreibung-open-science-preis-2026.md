@@ -7,7 +7,6 @@ labels: "News"
 show_on:
   - home
   - open-science
-featured: false
 draft: false
 ---
 
