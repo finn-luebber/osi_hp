@@ -7,7 +7,6 @@ labels: "Collaboration"
 show_on:
   - home
   - metasience
-featured: false
 draft: false
 ---
 

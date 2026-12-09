@@ -5,7 +5,6 @@ summary: "Dr. Lena Rademacher presented the Open Science Initiative at the Jahre
 labels: "Presentations"
 show_on:
   - home
-featured: false
 draft: false
 ---
 
