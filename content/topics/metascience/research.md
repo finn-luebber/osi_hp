@@ -7,7 +7,7 @@ link_url: "/news/label/publications/"
 ---
 
 ## Lottery-first
-In a [comment in Nature Human Behaviour in 2023](https://www.nature.com/ articles/s41562-023-01649-y) we proposed the lottery-first approach for the first time, together with an [interactive tool](/metascience/grantinq/) to simulate grant distribution. Through this article we got in contact with the [Stiftung Innovation in der Hochschullehre](stiftung-hochschullehre.de/en) who uses such an approach in their Freiraum funding line and established a collaboration. A first paper about the Freiraum evaluation [has been published](https://doi.org/10.1038/s41467-025-65660-9) in Nature Communications. 
+In a [comment in Nature Human Behaviour in 2023](https://www.nature.com/articles/s41562-023-01649-y) we proposed the lottery-first approach for the first time, together with an [interactive tool](/metascience/grantinq/) to simulate grant distribution. Through this article we got in contact with the [Stiftung Innovation in der Hochschullehre](stiftung-hochschullehre.de/en) who uses such an approach in their Freiraum funding line and established a collaboration. A first paper about the Freiraum evaluation [has been published](https://doi.org/10.1038/s41467-025-65660-9) in Nature Communications. 
 
 ## All publications:
 - **2026** – Aczel B, Szaszi B, … Luebber F, … et al. Investigating the analytical robustness of the social and behavioural sciences. Nature. [doi:10.1038/s41586-025-09844-9](https://doi.org/10.1038/s41586-025-09844-9)

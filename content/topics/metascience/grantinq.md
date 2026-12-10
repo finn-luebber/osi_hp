@@ -4,4 +4,4 @@ summary: "An [interactive app](https://osi-luebeck.de/grantinq/) for simulating 
 order: 20
 ---
 
-We presented the app in [a comment in Nature Human Behaviour](https://www.nature.com/  articles/s41562-023-01649-y) in which we argue in favor of the [lottery-first approach] to funding.
+We presented the app in [a comment in Nature Human Behaviour](https://www.nature.com/articles/s41562-023-01649-y) in which we argue in favor of the lottery-first approach ([see research](/metascience/research)) to funding.
