@@ -8,7 +8,7 @@ image: content/uploads/Screenshot 2026-12-07 121111.png
 image_alt: "Invitation to the next Zwischenräume talk"
 image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
 
-labels: "Events, Citizen Science"      # separated by commas
+labels: "Talk, Citizen Science"      # separated by commas
 
 # Where it appears (one or more): home, open-science, citizen-science, metascience
 show_on:

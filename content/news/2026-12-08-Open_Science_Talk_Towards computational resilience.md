@@ -7,9 +7,9 @@ summary: "The next talk in our Open Science lecture series by Soumya Ray will ta
 # Picture: a file in content/uploads/ (1600 × 900 pixels is ideal) and a short description
 image: "/uploads/SoumyaRay.png"
 image_alt: "Portrait of Soumya Ray"
-image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
+image_focus: center                      # cut-out in previews: auto, top, top-left, center, bottom …
 
-labels: "Talks, Open Science"      # separated by commas
+labels: "Talk, Open Science"      # separated by commas
 
 # Where it appears (one or more): home, open-science, citizen-science, metascience
 show_on:
