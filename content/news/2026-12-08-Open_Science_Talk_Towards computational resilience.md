@@ -1,6 +1,6 @@
 ---
 
-title: "Open Science Talk "Towards computational resilience: research packages, golden fixtures, and open formats"
+title: "Open Science Talk Towards computational resilience: research packages, golden fixtures, and open formats"
 date: 2026-11-01                       # publication date (year-month-day)
 summary: "The next talk in our Open Science lecture series by Soumya Ray will take place on Friday, 27th of November at 11:00 cet (hybrid format, information below)."
 
