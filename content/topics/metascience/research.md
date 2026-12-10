@@ -14,8 +14,7 @@ summary: "Publications on open science and meta science by OSI members, includin
 | 2013 | Martínez Mateo M, Cabanis M, Stenmanns J, Krach S. **Essentializing the binary self: individualism and collectivism in cultural neuroscience.** *Frontiers in Human Neuroscience* 7:289. [doi:10.3389/fnhum.2013.00289](https://doi.org/10.3389/fnhum.2013.00289) |
 | 2013 | Martínez Mateo M, Cabanis M, Cruz de Echeverría Loebell N, Krach S. **On the role of critique for science: a reply to Bao and Pöppel.** *Neuroscience & Biobehavioral Reviews* 37:723–725. [doi:10.1016/j.neubiorev.2012.11.006](https://doi.org/10.1016/j.neubiorev.2012.11.006) |
 | 2012 | Martínez Mateo M, Cabanis M, Cruz de Echeverría Loebell N, Krach S. **Concerns about cultural neurosciences: a critical analysis.** *Neuroscience & Biobehavioral Reviews* 36:152–161. [doi:10.1016/j.neubiorev.2011.05.006](https://doi.org/10.1016/j.neubiorev.2011.05.006) |
-| 2011 | Bedenbender J, Paulus FM, Krach S, et al. **Functional connectivity analyses in imaging genetics: considerations on methods and data interpretation.** *PLOS ONE* 6:e26354. [doi:10.1371/journal.pone.0026354](https://doi.org/10.1371/journal.pone.0026354) |
-"
+| 2011 | Bedenbender J, Paulus FM, Krach S, et al. **Functional connectivity analyses in imaging genetics: considerations on methods and data interpretation.** *PLOS ONE* 6:e26354. [doi:10.1371/journal.pone.0026354](https://doi.org/10.1371/journal.pone.0026354) |"
 order: 10
 link_text: "Publications in the news"
 link_url: "/news/label/publications/"
