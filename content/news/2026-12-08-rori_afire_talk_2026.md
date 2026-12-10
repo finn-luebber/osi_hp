@@ -9,7 +9,7 @@ image:
 image_alt: ""
 image_focus: auto                      # cut-out in previews: auto, top, top-left, center, bottom …
 
-labels: "Events, Meta Science"      # separated by commas
+labels: "Talks, Meta Science"      # separated by commas
 
 # Where it appears (one or more): home, open-science, citizen-science, metascience
 show_on:
