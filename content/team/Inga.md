@@ -2,7 +2,8 @@
 name: "Inga Oberpichler"
 expertise: "[FIELD OF EXPERTISE]"
 institute: "Center for Doctoral Studies"
-photo: "/uploads/name-1-portrait.jpg"
+photo: "/uploads/Inga_Portrait.jpeg"
+photo_focus: auto
 order: 80
 area_open_science: "member"
 area_citizen_science: "none"
