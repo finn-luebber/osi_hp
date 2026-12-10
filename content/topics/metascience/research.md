@@ -1,9 +1,12 @@
 ---
 title: "Research"
-summary: |
-  Publications on open science and meta science by OSI members, including in Nature, Nature Communications and Nature Human Behaviour.
+summary: "Publications on open science and meta science by OSI members, including in Nature, Nature Communications and Nature Human Behaviour"
+order: 10
+link_text: "Publications in the news"
+link_url: "/news/label/publications/"
+---
 
-  | Year | Reference |
+| Year | Reference |
   |---|---|
   | 2026 | Aczel B, Szaszi B, … Luebber F, … et al. **Investigating the analytical robustness of the social and behavioural sciences.** *Nature*. [doi:10.1038/s41586-025-09844-9](https://doi.org/10.1038/s41586-025-09844-9) |
   | 2025 | Luebber F, Krach S, Paulus FM, Rademacher L, Rahal R-M. **Lottery before peer review is associated with increased female representation and reduced estimated economic cost in a German funding line.** *Nature Communications* 16:9824. [doi:10.1038/s41467-025-65660-9](https://doi.org/10.1038/s41467-025-65660-9) |
@@ -17,7 +20,3 @@ summary: |
   | 2013 | Martínez Mateo M, Cabanis M, Cruz de Echeverría Loebell N, Krach S. **On the role of critique for science: a reply to Bao and Pöppel.** *Neuroscience & Biobehavioral Reviews* 37:723–725. [doi:10.1016/j.neubiorev.2012.11.006](https://doi.org/10.1016/j.neubiorev.2012.11.006) |
   | 2012 | Martínez Mateo M, Cabanis M, Cruz de Echeverría Loebell N, Krach S. **Concerns about cultural neurosciences: a critical analysis.** *Neuroscience & Biobehavioral Reviews* 36:152–161. [doi:10.1016/j.neubiorev.2011.05.006](https://doi.org/10.1016/j.neubiorev.2011.05.006) |
   | 2011 | Bedenbender J, Paulus FM, Krach S, et al. **Functional connectivity analyses in imaging genetics: considerations on methods and data interpretation.** *PLOS ONE* 6:e26354. [doi:10.1371/journal.pone.0026354](https://doi.org/10.1371/journal.pone.0026354) |
-order: 10
-link_text: "Publications in the news"
-link_url: "/news/label/publications/"
----
