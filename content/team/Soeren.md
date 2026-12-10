@@ -3,6 +3,7 @@ name: "Sören Krach"
 expertise: "Social Neuroscience, Meta Science"
 institute: "Department of Psychiatry and Psychotherapy"
 photo: "/uploads/krach.jpg"
+photo_focus: center
 order: 40
 area_citizen_science: "member"
 area_metascience: "member"

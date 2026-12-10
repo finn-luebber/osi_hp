@@ -2,7 +2,7 @@
 name: "Silke Szymczak"
 expertise: "Biostatistics, Open Data & Software, Reproducible Computational Research"
 institute: "Institute of Medical Biometry and Statistics"
-photo: "/uploads/csm_szymczakSilke_a1_2_fe68c00cff.jpg"
+photo: "/uploads/csm_szymczakSilke_a1_2_fe68c00cff.jpeg"
 photo_focus: center
 order: 50
 area_open_science: "member"
