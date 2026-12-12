@@ -1,6 +1,6 @@
 ---
 name: "Inga Oberpichler"
-expertise: ", Doctoral & Postdoctoral Training, Research Integrity, Research Data Management"
+expertise: "Doctoral & Postdoctoral Training, Research Integrity, Research Data Management"
 institute: "Center for Doctoral Studies"
 photo: "/uploads/Inga_Portrait.jpeg"
 photo_focus: auto
