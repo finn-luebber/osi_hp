@@ -1,7 +1,7 @@
 hero:
   number: "03"
   title: "Research on how research works"
-  lead: "Meta Science examines the structures of the science system itself: how research is planned, published, evaluated and rewarded, and how this could work better."
+  lead: "Meta Science examines the structures of the science system itself: how research is funded, planned, executed, published, evaluated and rewarded, and how this could be improved."
 events_box:
   title: "Upcoming events"
   empty: "No upcoming dates in Meta Science at the moment."
@@ -14,15 +14,12 @@ activities:
   columns:
     - title: "Research"
       points:
-        - "Publications on open science and metascience"
+        - "Publications on open science and metascience, such as funding, theory formalization, and measurement"
         - "Open science surveys on campus, with a report to the university leadership"
     - title: "Events"
       points:
         - "Talks at scientific conferences and contributions to panel discussions"
-        - "[UPCOMING EVENTS]"
-    - title: "Member activities"
-      points:
-        - "Studies and projects run by OSI members: [CURRENT ACTIVITIES]"
+        - "[Upcoming events](/news/area/metascience/dates/)"
 people:
   title: "People in this area"
 join:

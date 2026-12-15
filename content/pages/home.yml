@@ -45,13 +45,13 @@ activities:
 boxes:
   - label: "Office hour"
     title: "Every last Friday of the month"
-    text: "Questions about preregistration, open data or anything else around open research? [Email us](mailto:open.science@uni-luebeck.de) to schedule a time in our Open Science office hour."
+    text: "Questions about preregistration, open data or anything else around open research? [Email us](mailto:open.science@uni-luebeck.de) to schedule a time in our Open Science office hour or just join us in our OSI-meetings everyt two months."
     link:
       text: "Book a slot by email"
       url: "mailto:open.science@uni-luebeck.de"
   - label: "Campus survey"
     title: "What researchers say they need"
-    text: "Asked what it would take to publish more open access, respondents most often named funding (n = 118). For sharing more data, it was time and information (n = 134)."
+    text: "We have seen increasing interest in and adoption of Open Science practices. Asked what it would take to publish more open access, respondents most often named more funding. For sharing more data, it was time and information."
     link:
       text: ""
       url: ""
@@ -59,8 +59,8 @@ boxes:
     title: "Part of a wider movement"
     text: "OSI Lübeck is a member of the Network of Open Science Initiatives (NOSI) and the German Reproducibility Network (GRN), which support universities and their staff in making science more reproducible and sustainable."
     link:
-      text: ""
-      url: ""
+      text: "GRN"
+      url: "https://reproducibilitynetwork.de/"
 join:
   title: "Interested in open science? Just email us."
   text: "We are open to interested people from all levels (students, PhDs, postdocs, professors) and all backgrounds at the University of Lübeck."
