@@ -1,6 +1,6 @@
 ---
 
-title: "Talk at the AFIRE Experimental Funders Group"
+title: "Recording of talk at the AFIRE Experimental Funders Group online"
 date: 2026-12-18                       # publication date (year-month-day)
 summary: "On December 16, Sören and Finn presented the findings from the evaluation of the lottery-first approach to research funding together with Marieke Rother from the Stiftung Innovation in der Hochschullehre. Over 60 funders from all over the world took part to learn about lottery-first. You can watch the talk following the link below."
 
@@ -37,7 +37,7 @@ material_4_title: "Villum Foundation"
 material_4_url: "https://villumfonden.dk/en"
 ---
 
-On **Wednesday, 16 December 2027**, Sören and Finn presented results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They were joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods.
+On **Wednesday, 16 December 2026**, Sören and Finn presented results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They were joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods.
 
 
 More about meta science: [Meta Science](/metascience/).

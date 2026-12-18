@@ -37,7 +37,7 @@ material_4_title: "Villum Foundation"
 material_4_url: "https://villumfonden.dk/en"
 ---
 
-On **Wednesday, 16 December 2027**, Sören and Finn will present results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They will be joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods. This meeting is for funders and by invitation only.
+On **Wednesday, 16 December 2026**, Sören and Finn will present results from the evaluation of the lottery-first approach to research funding their team collected in cooperation with the Stiftung Innovation in der Hochschullehre (StIL) at the event "‘Lottery First’ methods: AFIRE Experimental Funders Group", organized by the Research on Research Institute. They will be joined by Marieke Rother from the StIL and by Anders Smith from the Villum Foundation (DK) who also use lottery-first methods. This meeting is for funders and by invitation only.
 
 
 
